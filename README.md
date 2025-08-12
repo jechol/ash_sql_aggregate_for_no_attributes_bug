@@ -1,4 +1,4 @@
-# Ash aggregate for has_one with no_attributes? true bug
+# Ash `aggregate` for `has_many` with `no_attributes?: true` bug
 
 ## Symptoms
 Post has a has_many relationship called important_tags with no_attributes? true, but the count aggregate for this fails.
